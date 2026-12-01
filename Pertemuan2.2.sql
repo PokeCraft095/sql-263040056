@@ -1,0 +1,4 @@
+CREATE DATABASE TokoRetailDB;
+GO
+USE TokoRetailDB;
+GO
